@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Prime Video</title>
+  <link rel="stylesheet" href="/Formularios/form3.css">
+</head>
+<body>
+  <div class="container">
+    <form class="form-cadastro">
+      <img src="imagens2/Amazon_Prime_Video_logo.svg (1).png" alt="Logo PrimeVideo" style="width:200px; height:80px; display:block; margin:0 auto 20px;">
+
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="nome" required autocomplete="name">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="email" required autocomplete="email">
+
+      <label for="senha">Senha:</label>
+      <input type="password" id="senha" name="senha" placeholder="senha" required autocomplete="new-password">
+
+      <label for="senha2">Repita sua senha:</label>
+      <input type="password" id="senha2" name="senha2" placeholder="Repita a senha" required autocomplete="new-password">
+
+      <label for="plano">Escolha seu plano:</label>
+      <select id="plano" name="plano" required>
+        <option value="">Escolha seu plano</option>
+        <option value="mensal">Mensal</option>
+        <option value="anual">Anual</option>
+      </select>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>
